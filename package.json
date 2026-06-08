@@ -1,0 +1,30 @@
+{
+  "name": "web-audit-remaster",
+  "version": "1.0.0",
+  "description": "AI-Powered Error Detection, WCAG 2.2, Framer Motion, UI/UX Pro Max & Security Auditor",
+  "main": "src/index.js",
+  "bin": {
+    "web-audit-remaster": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Tests not yet implemented\" && exit 0"
+  },
+  "keywords": [
+    "website audit",
+    "accessibility",
+    "wcag",
+    "ui/ux",
+    "security",
+    "animation"
+  ],
+  "author": "Mark Tantongco",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marktantongco/web-audit-remaster"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

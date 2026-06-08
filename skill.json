@@ -1,0 +1,69 @@
+{
+  "name": "web-audit-remaster",
+  "version": "1.0.0",
+  "displayName": "Web Audit Remaster – AI-Powered Error Detection, WCAG 2.2, Framer Motion, UI/UX Pro Max & Security Auditor",
+  "description": "Automatically find and fix website errors, apply modern mobile-first UI/UX, implement scroll/hover/swipe animations, enforce color contrast & typography rules, and run security scans – one skill.",
+  "author": "Mark Tantongco",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marktantongco/web-audit-remaster"
+  },
+  "keywords": [
+    "website audit",
+    "error fixing",
+    "accessibility",
+    "WCAG 2.2",
+    "mobile-first",
+    "framer motion",
+    "ui/ux redesign",
+    "interactive components",
+    "infinite redirect fix",
+    "color contrast",
+    "typography pairing",
+    "security scanner",
+    "geo-optimized",
+    "responsive design"
+  ],
+  "main": "src/index.js",
+  "dependencies": {
+    "stitch-loop": "latest",
+    "framer-motion-animator": "latest",
+    "ui-ux-pro-max": "latest",
+    "skill-auditor": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Tests not yet implemented\" && exit 0"
+  },
+  "skillConfig": {
+    "phases": [
+      {
+        "name": "stitch-loop",
+        "description": "Detect and fix HTTP errors, broken links, JS exceptions"
+      },
+      {
+        "name": "framer-motion-animator",
+        "description": "Add hover, swipe, scroll animations, page transitions"
+      },
+      {
+        "name": "ui-ux-pro-max",
+        "description": "161 palettes, 57 font pairings, WCAG guidelines, 99 UX rules"
+      },
+      {
+        "name": "skill-auditor",
+        "description": "Security pattern scanning + AST dataflow tracing"
+      }
+    ],
+    "defaultConfig": {
+      "contrastRatio": 4.5,
+      "preferFontPairing": "inter-roboto",
+      "animationPreset": "subtle",
+      "securityLevel": "high",
+      "outputFormat": "html"
+    }
+  }
+}

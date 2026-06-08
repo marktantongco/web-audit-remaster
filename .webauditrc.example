@@ -1,0 +1,10 @@
+{
+  "contrastRatio": 4.5,
+  "preferFontPairing": "inter-roboto",
+  "animationPreset": "subtle",
+  "securityLevel": "high",
+  "outputFormat": "html",
+  "excludePaths": ["/admin", "/api"],
+  "maxPages": 100,
+  "timeout": 30000
+}

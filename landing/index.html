@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Audit Remaster - AI-Powered Website Auditing</title>
+    <meta name="description" content="Automatically find and fix website errors, apply modern mobile-first UI/UX, implement animations, and run security scans.">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="https://cdn.jsdelivr.net/npm/framer-motion@11/dist/framer-motion.js"></script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">v1.0.0 • Open Source</span>
+                <h1 class="hero-title">
+                    Transform Your Website<br>
+                    <span class="gradient-text">in One Command</span>
+                </h1>
+                <p class="hero-subtitle">
+                    AI-powered error detection • WCAG 2.2 compliance • Framer Motion animations • Security auditing
+                </p>
+                <div class="cta-group">
+                    <button class="btn btn-primary" onclick="copyInstall()">
+                        <span>npm install -g web-audit-remaster</span>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8 2v12m0 0l-4-4m4 4l4-4"/>
+                        </svg>
+                    </button>
+                    <a href="https://github.com/marktantongco/web-audit-remaster" class="btn btn-secondary">
+                        View on GitHub
+                    </a>
+                </div>
+                <div class="demo-command">
+                    <code>$ web-audit-remaster https://yoursite.com --remaster</code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">4-Phase Fix Flow</h2>
+            <div class="feature-grid">
+                <div class="feature-card" data-phase="1">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Stitch Loop</h3>
+                    <p>Detects 404s, 500s, broken links, and JavaScript errors</p>
+                    <ul class="feature-list">
+                        <li>HTTP status checks</li>
+                        <li>Infinite redirect detection</li>
+                        <li>Auto-fix broken links</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-phase="2">
+                    <div class="feature-icon">🎬</div>
+                    <h3>Framer Motion</h3>
+                    <p>Adds hover, scroll, and tap animations with spring physics</p>
+                    <ul class="feature-list">
+                        <li>Interactive micro-animations</li>
+                        <li>Scroll-triggered effects</li>
+                        <li>Page transitions</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-phase="3">
+                    <div class="feature-icon">🎨</div>
+                    <h3>UI/UX Pro Max</h3>
+                    <p>161 palettes, 57 font pairings, WCAG 4.5:1 contrast</p>
+                    <ul class="feature-list">
+                        <li>Color contrast validation</li>
+                        <li>Typography pairing</li>
+                        <li>Mobile-first layout</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-phase="4">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Skill Auditor</h3>
+                    <p>Security scanning for vulnerabilities and backdoors</p>
+                    <ul class="feature-list">
+                        <li>Prompt injection detection</li>
+                        <li>Credential leak scanning</li>
+                        <li>CSP header validation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo -->
+    <section class="demo">
+        <div class="container">
+            <h2 class="section-title">See It in Action</h2>
+            <div class="demo-container">
+                <div class="demo-input">
+                    <input type="url" id="url-input" placeholder="https://example.com" value="https://example.com">
+                    <button class="btn btn-primary" onclick="runDemo()">Audit Now</button>
+                </div>
+                <div class="demo-output" id="demo-output">
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-body">
+                            <p>$ web-audit-remaster https://example.com --remaster</p>
+                            <p class="loading">⏳ Scanning pages...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Audit Phases</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">161</div>
+                    <div class="stat-label">Color Palettes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">57</div>
+                    <div class="stat-label">Font Pairings</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">WCAG 2.2</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Website?</h2>
+            <p>Join developers fixing, animating, and securing websites in one command</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large" onclick="copyInstall()">
+                    Get Started Now
+                </button>
+                <a href="https://github.com/marktantongco/web-audit-remaster" class="btn btn-outline btn-large">
+                    Documentation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>MIT Licensed • Built by Mark Tantongco</p>
+            <div class="footer-links">
+                <a href="https://github.com/marktantongco/web-audit-remaster">GitHub</a>
+                <a href="https://github.com/marktantongco/web-audit-remaster/issues">Issues</a>
+                <a href="https://github.com/marktantongco/web-audit-remaster/blob/main/CONTRIBUTING.md">Contributing</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
